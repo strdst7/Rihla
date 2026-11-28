@@ -1,0 +1,1216 @@
+@media (min-width: 1550px) {
+  :root {
+    --sidebar: 244px;
+  }
+  .workspace-inner {
+    padding: 29px 38px;
+  }
+  .topbar {
+    padding: 0 38px;
+  }
+  .journey-banner {
+    min-height: 213px;
+  }
+  .hero-content {
+    padding: 27px 30px;
+  }
+  .hero-content h2 {
+    font-size: 35px;
+  }
+  .stats-grid {
+    gap: 18px;
+  }
+  .stat-card {
+    padding: 17px 19px;
+  }
+  .stat-value {
+    font-size: 27px;
+  }
+  .compact .prayer-row {
+    min-height: 43px;
+  }
+  .timeline-item {
+    min-height: 51px;
+  }
+  .quick-card {
+    padding: 17px;
+  }
+  .welcome h1 {
+    font-size: 34px;
+  }
+  .stat-top {
+    font-size: 13px;
+  }
+  .panel-header {
+    padding: 19px 21px 15px;
+  }
+  .panel-header h2 {
+    font-size: 18px;
+  }
+  .quick-card strong {
+    font-size: 13px;
+  }
+  .nav-item {
+    height: 45px;
+    font-size: 14px;
+  }
+  .sidebar-lower {
+    padding-left: 19px;
+    padding-right: 19px;
+  }
+}
+@media (max-width: 1250px) {
+  :root {
+    --sidebar: 211px;
+  }
+  .workspace-inner {
+    padding: 23px 23px 20px;
+  }
+  .topbar {
+    padding: 0 23px;
+  }
+  .brand-row {
+    padding-left: 22px;
+  }
+  .stat-card {
+    padding: 13px;
+  }
+  .stats-grid {
+    gap: 11px;
+  }
+  .stat-top {
+    font-size: 11px;
+    gap: 7px;
+  }
+  .stat-top > .icon-tile {
+    width: 28px;
+    height: 28px;
+  }
+  .stat-value {
+    font-size: 22px;
+  }
+  .stat-value .stat-time {
+    font-size: 11px;
+  }
+  .stat-meta {
+    font-size: 10px;
+  }
+  .quick-grid,
+  .provider-grid {
+    gap: 10px;
+  }
+  .quick-card {
+    gap: 8px;
+    padding: 12px 10px;
+  }
+  .quick-card small {
+    font-size: 9px;
+  }
+  .quick-card > svg:last-child {
+    display: none;
+  }
+  .module-columns {
+    grid-template-columns: minmax(0, 1.5fr) minmax(225px, 1fr);
+    gap: 16px;
+  }
+  .stat-value .prep-label {
+    font-size: 10px;
+  }
+  .hero-content h2 {
+    font-size: 30px;
+  }
+  .nav-item {
+    font-size: 12.8px;
+  }
+  .top-actions {
+    gap: 14px;
+  }
+  .date-display {
+    gap: 8px;
+  }
+  .date-display strong {
+    font-size: 11px;
+  }
+  .date-display span {
+    font-size: 10px;
+  }
+  .tl-content strong {
+    font-size: 12px;
+  }
+}
+@media (max-width: 1080px) {
+  :root {
+    --sidebar: 194px;
+  }
+  .workspace-inner {
+    padding: 21px 19px;
+  }
+  .topbar {
+    padding: 0 19px;
+  }
+  .side-nav {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .brand-row {
+    padding: 25px 20px;
+  }
+  .brand {
+    gap: 9px;
+  }
+  .brand-words strong {
+    font-size: 27px;
+  }
+  .nav-item {
+    padding: 0 12px;
+    gap: 10px;
+    font-size: 12.3px;
+  }
+  .nav-label {
+    margin-left: 12px;
+  }
+  .stat-top > svg:last-child {
+    display: none;
+  }
+  .stat-value .prep-label {
+    font-size: 9px;
+  }
+  .stat-value {
+    gap: 5px;
+  }
+  .hero-content {
+    padding: 21px 23px;
+  }
+  .journey-banner {
+    min-height: 181px;
+  }
+  .hero-photo {
+    left: 22%;
+  }
+  .stat-card {
+    padding: 11px;
+  }
+  .stat-meta {
+    gap: 3px;
+  }
+  .date-display > svg {
+    display: none;
+  }
+  .sidebar-lower {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .reflection {
+    padding: 14px;
+  }
+  .stat-top {
+    font-size: 10.8px;
+  }
+  .stats-grid {
+    gap: 10px;
+  }
+  .quick-card strong {
+    font-size: 11.4px;
+  }
+  .quick-card .icon-tile {
+    width: 29px;
+    height: 31px;
+  }
+  .quick-card small {
+    font-size: 8.2px;
+  }
+  .dashboard-panels {
+    gap: 14px;
+  }
+  .panel-header {
+    padding: 15px 15px 12px;
+  }
+  .timeline-list {
+    padding: 12px 16px 6px;
+  }
+  .panel-header h2 {
+    font-size: 15.5px;
+  }
+  .panel-header .text-button {
+    font-size: 9.7px;
+  }
+  .tl-content em {
+    font-size: 7.5px;
+  }
+  .padded {
+    padding: 17px;
+  }
+  .module-columns {
+    grid-template-columns: minmax(0, 1.45fr) minmax(210px, 1fr);
+  }
+  .guide-summary h2 {
+    font-size: 19px;
+  }
+  .page-heading h1 {
+    font-size: 28px;
+  }
+  .page-heading p {
+    font-size: 12px;
+  }
+  .rounds span {
+    width: 29px;
+    height: 29px;
+  }
+  .sidebar-footer {
+    font-size: 9px;
+    padding-left: 20px;
+  }
+  .activity-main h3 {
+    font-size: 14px;
+  }
+  .provider-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 900px) {
+  :root {
+    --sidebar: 0px;
+  }
+  .sidebar {
+    width: 234px;
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition:
+      transform 0.22s,
+      visibility 0.22s;
+    z-index: 70;
+  }
+  .sidebar.is-open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+  .drawer-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 65;
+    background: #1226387a;
+    backdrop-filter: blur(2px);
+  }
+  .drawer-close {
+    display: flex;
+    position: absolute;
+    right: 13px;
+    top: 18px;
+    color: #c5ced7;
+  }
+  .drawer-close:hover {
+    background: #ffffff12;
+  }
+  .mobile-menu {
+    display: flex;
+  }
+  .breadcrumb-icon {
+    display: none;
+  }
+  .workspace {
+    margin: 0;
+  }
+  .workspace-inner {
+    padding: 23px 24px 90px;
+  }
+  .topbar {
+    padding: 0 21px;
+    height: 58px;
+  }
+  .bottom-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+    z-index: 50;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #fffffff7;
+    backdrop-filter: blur(12px);
+    border-top: 1px solid #dfe4e7;
+    padding: 5px 5px max(5px, env(safe-area-inset-bottom));
+    box-shadow: 0 -3px 16px #233a4710;
+  }
+  .bottom-nav button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    color: #92a0a8;
+    padding: 5px 9px;
+    min-width: 58px;
+    border-radius: 6px;
+  }
+  .bottom-nav button span {
+    font-size: 9.5px;
+    font-weight: 550;
+  }
+  .bottom-nav button.active {
+    color: #917643;
+    background: #f7f2e7;
+  }
+  .nav-item {
+    font-size: 14px;
+    height: 44px;
+  }
+  .brand-row {
+    padding: 25px;
+  }
+  .brand {
+    gap: 13px;
+  }
+  .side-nav {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .sidebar-lower {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .nav-label {
+    font-size: 9.5px;
+  }
+  .nav-divider {
+    margin-top: 17px;
+    margin-bottom: 18px;
+  }
+  .sidebar-footer {
+    padding: 13px 25px;
+  }
+  .toast {
+    bottom: 75px;
+    left: 50%;
+    width: max-content;
+    max-width: calc(100% - 28px);
+  }
+  .stat-top {
+    font-size: 11.5px;
+  }
+  .stat-card {
+    padding: 14px;
+  }
+  .hero-content {
+    padding: 22px;
+  }
+  .welcome h1 {
+    font-size: 29px;
+  }
+  .welcome {
+    margin-bottom: 19px;
+  }
+  .quick-card strong {
+    font-size: 12px;
+  }
+  .quick-card small {
+    font-size: 9px;
+  }
+  .quick-card .icon-tile {
+    width: 32px;
+    height: 33px;
+  }
+  .sidebar-lower .reflection p {
+    font-size: 13px;
+  }
+  .dashboard-foot {
+    margin-top: 18px;
+  }
+  .stat-meta {
+    font-size: 10.5px;
+  }
+  .top-actions {
+    gap: 13px;
+  }
+}
+@media (max-width: 700px) {
+  .workspace-inner {
+    padding: 20px 17px 85px;
+  }
+  .date-display {
+    display: none;
+  }
+  .module-columns {
+    grid-template-columns: 1fr;
+  }
+  .module-columns > aside,
+  .reader-columns > .goal-card {
+    min-width: 0;
+  }
+  .module-columns > .stack {
+    gap: 15px;
+  }
+  .guide-summary {
+    padding: 17px;
+    gap: 12px;
+  }
+  .guide-summary h2 {
+    font-size: 17px;
+  }
+  .guide-summary > .icon-tile {
+    width: 40px;
+    height: 40px;
+  }
+  .guide-summary .eyebrow {
+    font-size: 8px;
+  }
+  .stats-grid {
+    gap: 10px;
+  }
+  .stat-card {
+    padding: 11px;
+  }
+  .stat-top {
+    font-size: 10px;
+    gap: 6px;
+  }
+  .stat-top > .icon-tile {
+    width: 24px;
+    height: 25px;
+    border-radius: 6px;
+  }
+  .stat-top > .icon-tile svg {
+    width: 16px;
+    height: 16px;
+  }
+  .stat-value {
+    font-size: 20px;
+  }
+  .stat-meta {
+    font-size: 9px;
+  }
+  .stat-value .stat-time {
+    font-size: 9px;
+  }
+  .stat-value .prep-label {
+    font-size: 8px;
+  }
+  .quick-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .quick-card {
+    padding: 12px;
+    gap: 11px;
+  }
+  .quick-card strong {
+    font-size: 12.5px;
+  }
+  .quick-card small {
+    font-size: 10px;
+  }
+  .quick-card > svg:last-child {
+    display: block;
+  }
+  .quick-card .icon-tile {
+    width: 35px;
+    height: 35px;
+  }
+  .panel-header h2 {
+    font-size: 15px;
+    gap: 6px;
+  }
+  .panel-header h2 > svg {
+    width: 16px;
+  }
+  .panel-header {
+    padding: 14px 13px 10px;
+  }
+  .timeline-list {
+    padding-left: 14px;
+    padding-right: 12px;
+  }
+  .timeline-item {
+    gap: 8px;
+  }
+  .tl-content strong {
+    font-size: 11.5px;
+    gap: 5px;
+  }
+  .tl-content em {
+    font-size: 7px;
+  }
+  .compact .prayer-row {
+    padding: 0 6px;
+    font-size: 12px;
+    gap: 8px;
+  }
+  .compact .prayer-row strong {
+    font-size: 11px;
+  }
+  .prayer-row .next-tag {
+    font-size: 7px;
+    padding: 1px 4px;
+  }
+  .dashboard-panels {
+    gap: 12px;
+  }
+  .page-heading {
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .page-heading > .btn {
+    min-width: 0;
+    font-size: 11px;
+    padding: 7px 10px;
+  }
+  .page-heading h1 {
+    font-size: 27px;
+  }
+  .page-heading p {
+    font-size: 12px;
+  }
+  .tabs button {
+    padding: 8px 13px;
+  }
+  .hero-content h2 {
+    font-size: 29px;
+  }
+  .dashboard-foot {
+    font-size: 8.5px;
+  }
+  .padded {
+    padding: 19px;
+  }
+  .plan-date-strip {
+    gap: 9px;
+    padding: 12px;
+  }
+  .plan-date-strip h2 {
+    font-size: 16px;
+  }
+  .daily-activity {
+    gap: 10px;
+  }
+  .daily-activity > .badge {
+    font-size: 9px;
+  }
+  .topbar {
+    padding: 0 14px;
+  }
+  .top-left {
+    gap: 8px;
+  }
+  .hero-details {
+    font-size: 10.8px;
+  }
+  .welcome-kicker {
+    font-size: 8px;
+  }
+  .daily-activity > .icon-tile {
+    display: none;
+  }
+}
+@media (max-width: 560px) {
+  .workspace-inner {
+    padding: 19px 15px 85px;
+  }
+  .topbar {
+    height: 55px;
+    padding: 0 12px;
+  }
+  .top-left {
+    font-size: 11.5px;
+    gap: 6px;
+  }
+  .top-actions {
+    gap: 8px;
+  }
+  .city-country,
+  .top-divider {
+    display: none;
+  }
+  .city-chip {
+    font-size: 10.5px;
+  }
+  .city-chip > .green-dot {
+    display: none;
+  }
+  .city-chip > svg {
+    display: block;
+    width: 11px;
+    height: 11px;
+  }
+  .avatar-button > svg {
+    display: none;
+  }
+  .avatar-button > span {
+    width: 29px;
+    height: 29px;
+    font-size: 10px;
+  }
+  .bell-button {
+    width: 27px;
+  }
+  .crumb-root,
+  .crumb-arrow {
+    display: none;
+  }
+  .mobile-menu {
+    width: 29px;
+  }
+  .top-left strong {
+    font-size: 12px;
+  }
+  .welcome h1 {
+    font-size: 26px;
+    font-weight: 630;
+    letter-spacing: -1.15px;
+  }
+  .welcome-kicker {
+    font-size: 8px;
+    margin-bottom: 6px;
+  }
+  .welcome-kicker > span {
+    width: 16px;
+  }
+  .welcome p {
+    font-size: 12px;
+    margin-top: 4px;
+  }
+  .welcome {
+    margin-bottom: 16px;
+  }
+  .journey-banner {
+    min-height: 187px;
+    border-radius: 11px;
+  }
+  .journey-photo {
+    left: 13%;
+    background-position: 62% 55%;
+  }
+  .hero-wash {
+    background:
+      linear-gradient(
+        90deg,
+        #213b4ff5 0%,
+        #213b4fdd 29%,
+        #2a4459a1 55%,
+        #23415d20 100%
+      ),
+      linear-gradient(0deg, #112c4555, transparent);
+  }
+  .hero-content {
+    padding: 20px 18px;
+  }
+  .hero-kicker {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+  }
+  .hero-content h2 {
+    font-size: 27px;
+    gap: 10px;
+    margin: 8px 0;
+  }
+  .hero-content h2 svg {
+    width: 20px;
+    height: 20px;
+  }
+  .hero-details {
+    font-size: 10.3px;
+    gap: 9px;
+  }
+  .hero-details > span {
+    gap: 5px;
+  }
+  .hero-details svg {
+    width: 12px;
+    height: 12px;
+  }
+  .hero-button {
+    font-size: 10.5px;
+    padding: 7px 10px;
+    margin-top: 17px;
+  }
+  .hero-status {
+    top: 13px;
+    right: 12px;
+    font-size: 8px;
+    padding: 3px 7px;
+  }
+  .photo-caption {
+    font-size: 7px;
+    right: 11px;
+    bottom: 9px;
+  }
+  .photo-caption svg {
+    width: 9px;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 12px 0 14px;
+  }
+  .stat-card {
+    padding: 12px 13px;
+    border-radius: 10px;
+  }
+  .stat-top {
+    font-size: 11px;
+    gap: 8px;
+  }
+  .stat-top > .icon-tile {
+    width: 27px;
+    height: 27px;
+  }
+  .stat-top > .icon-tile svg {
+    width: 16px;
+    height: 16px;
+  }
+  .stat-top > svg:last-child {
+    display: block;
+    width: 10px;
+    height: 10px;
+  }
+  .stat-value {
+    font-size: 22px;
+    margin: 7px 0 2px;
+    gap: 7px;
+  }
+  .stat-value .stat-time {
+    font-size: 10.2px;
+  }
+  .stat-meta {
+    font-size: 9.6px;
+    gap: 4px;
+  }
+  .stat-meta svg {
+    width: 10px;
+    height: 10px;
+  }
+  .stat-value .prep-label {
+    font-size: 9px;
+  }
+  .stat-value small {
+    font-size: 16px;
+  }
+  .stat-card .progress-bar {
+    margin-top: 7px;
+  }
+  .dashboard-panels {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .panel-header {
+    padding: 15px 17px 12px;
+  }
+  .panel-header h2 {
+    font-size: 17px;
+    gap: 9px;
+  }
+  .panel-header h2 > svg {
+    width: 19px;
+    height: 19px;
+  }
+  .panel-header .text-button {
+    font-size: 11px;
+  }
+  .compact.prayer-list {
+    padding: 6px 10px;
+  }
+  .compact .prayer-row {
+    min-height: 39px;
+    padding: 0 9px;
+    gap: 11px;
+    font-size: 13px;
+  }
+  .compact .prayer-row strong {
+    font-size: 12.5px;
+  }
+  .prayer-row .next-tag {
+    font-size: 8px;
+    padding: 2px 5px;
+  }
+  .panel-bottom {
+    min-height: 39px;
+    font-size: 11.5px;
+  }
+  .timeline-list {
+    padding: 14px 18px 7px;
+  }
+  .timeline-item {
+    gap: 12px;
+    min-height: 47px;
+  }
+  .tl-content strong {
+    font-size: 13px;
+    gap: 8px;
+  }
+  .tl-content em {
+    font-size: 8px;
+  }
+  .tl-time {
+    font-size: 9px;
+  }
+  .quick-section {
+    margin-top: 18px;
+  }
+  .section-title h2 {
+    font-size: 17px;
+  }
+  .section-title span {
+    font-size: 9px;
+  }
+  .quick-grid {
+    gap: 9px;
+  }
+  .quick-card {
+    padding: 11px 9px;
+    gap: 8px;
+  }
+  .quick-card strong {
+    font-size: 11.3px;
+  }
+  .quick-card small {
+    font-size: 8.6px;
+  }
+  .quick-card .icon-tile {
+    width: 30px;
+    height: 32px;
+  }
+  .quick-card > svg:last-child {
+    width: 10px;
+  }
+  .dashboard-foot {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 8.5px;
+  }
+  .page-heading {
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+  .page-heading .eyebrow {
+    font-size: 8px;
+  }
+  .page-heading h1 {
+    font-size: 26px;
+  }
+  .page-heading > .btn {
+    font-size: 11px;
+    min-height: 32px;
+  }
+  .page-heading p {
+    font-size: 12px;
+  }
+  .guide-summary {
+    padding: 15px;
+  }
+  .guide-summary h2 {
+    font-size: 15.5px;
+  }
+  .summary-progress {
+    width: 15%;
+  }
+  .summary-progress strong {
+    font-size: 11px;
+  }
+  .guide-summary > .icon-tile {
+    height: 34px;
+    width: 34px;
+  }
+  .guide-summary > .icon-tile svg {
+    width: 23px;
+  }
+  .stage-header {
+    padding: 15px;
+    gap: 10px;
+  }
+  .stage-header > span:nth-child(2) strong {
+    font-size: 16px;
+  }
+  .stage-body {
+    padding: 0 16px 14px;
+  }
+  .check-row strong {
+    font-size: 13px;
+  }
+  .check-row small {
+    font-size: 11.5px;
+  }
+  .tabs {
+    width: 100%;
+    gap: 1px;
+    padding: 3px;
+  }
+  .tabs button {
+    padding: 8px 5px;
+    justify-content: center;
+    gap: 4px;
+    font-size: 10.4px;
+    flex: 1;
+    white-space: nowrap;
+  }
+  .tabs button svg {
+    width: 14px;
+    height: 14px;
+  }
+  .next-prayer-banner {
+    padding: 17px;
+    gap: 11px;
+  }
+  .next-prayer-banner > .icon-tile {
+    width: 36px;
+    height: 36px;
+  }
+  .next-prayer-banner .eyebrow {
+    font-size: 7px;
+  }
+  .next-prayer-banner h2 {
+    font-size: 20px;
+  }
+  .next-prayer-banner h2 span {
+    font-size: 13px;
+  }
+  .countdown-chip {
+    font-size: 9px;
+    padding: 4px 6px;
+  }
+  .permit-content {
+    padding: 20px;
+  }
+  .permit-content h2 {
+    font-size: 24px;
+  }
+  .permit-content p {
+    font-size: 11px;
+  }
+  .permit-photo {
+    left: 15%;
+  }
+  .detail-grid {
+    gap: 18px;
+    padding: 19px;
+  }
+  .detail-grid strong {
+    font-size: 15px;
+  }
+  .panel-actions .btn {
+    font-size: 11px;
+    padding: 8px 12px;
+  }
+  .padded h2 {
+    font-size: 17px;
+  }
+  .reader-toolbar {
+    gap: 8px;
+    padding: 13px;
+  }
+  .reader-toolbar label {
+    font-size: 10px;
+  }
+  .reader-toolbar select {
+    font-size: 11px;
+  }
+  .verses {
+    padding: 0 16px;
+  }
+  .verse .arabic {
+    font-size: 27px;
+  }
+  .reader-pages {
+    padding: 6px 13px;
+    font-size: 10px;
+  }
+  .qibla-card,
+  .tasbih-card {
+    padding: 23px 15px;
+  }
+  .route-form {
+    padding: 16px;
+  }
+  .providers .section-title {
+    align-items: center;
+  }
+  .provider-grid {
+    gap: 9px;
+  }
+  .result-heading h2 {
+    font-size: 17px;
+  }
+  .result-heading p {
+    display: block;
+    font-size: 11px;
+  }
+  .result-heading p svg {
+    display: inline;
+  }
+  .route-result {
+    padding: 18px;
+  }
+  .route-result .btn {
+    font-size: 10.5px;
+    padding: 7px 9px;
+  }
+  .plan-date-strip {
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+  .plan-date-strip .icon-button {
+    width: 24px;
+  }
+  .plan-date-strip h2 {
+    font-size: 14px;
+  }
+  .plan-date-strip .badge {
+    font-size: 8px;
+  }
+  .plan-date-strip small {
+    font-size: 7px;
+  }
+  .plan-filters {
+    padding: 12px 10px;
+    gap: 2px;
+  }
+  .filter-chip {
+    font-size: 10.4px;
+    padding: 6px 8px;
+  }
+  .activity-list {
+    padding: 0 13px;
+  }
+  .daily-activity {
+    gap: 9px;
+    padding: 14px 0;
+  }
+  .daily-activity .activity-main h3 {
+    font-size: 13px;
+  }
+  .activity-main small {
+    font-size: 10px;
+  }
+  .daily-activity > .badge {
+    display: none;
+  }
+  .daily-activity .delete-action {
+    width: 25px;
+  }
+  .trip-summary {
+    padding: 20px;
+  }
+  .trip-summary h2 {
+    font-size: 26px;
+  }
+  .journey-stops {
+    padding: 4px 16px;
+  }
+  .journey-stop {
+    gap: 12px;
+  }
+  .journey-stop h3 {
+    font-size: 14px;
+  }
+  .journey-stop p {
+    font-size: 11px;
+  }
+  .dialog {
+    padding: 21px;
+    max-height: calc(100dvh - 32px);
+    border-radius: 13px;
+  }
+  .dialog h2 {
+    font-size: 23px;
+  }
+  .dialog-desc {
+    font-size: 12px;
+  }
+  .form-two {
+    gap: 10px;
+  }
+  .editor-form label {
+    font-size: 11px;
+  }
+  .editor-form input,
+  .editor-form select {
+    font-size: 13px;
+    padding: 9px;
+  }
+  .record-list > div {
+    font-size: 11.5px;
+  }
+  .ticket-info strong {
+    font-size: 17px;
+  }
+  .toast {
+    font-size: 11px;
+    line-height: 1.5;
+    bottom: 76px;
+  }
+  .bottom-nav button {
+    min-width: 53px;
+  }
+  .sidebar-lower {
+    padding-top: 18px;
+  }
+  .sidebar-footer {
+    padding-bottom: 12px;
+  }
+  .topbar .avatar-button {
+    margin-left: 2px;
+  }
+  .quick-section .section-title span {
+    display: none;
+  }
+}
+@media (max-height: 760px) and (min-width: 901px) {
+  .reflection {
+    padding: 12px 13px;
+  }
+  .reflection p {
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 7px 0;
+  }
+  .sidebar-lower {
+    padding-top: 17px;
+  }
+  .side-actions {
+    margin-top: 9px;
+  }
+  .side-actions button {
+    min-height: 29px;
+    font-size: 11.5px;
+  }
+  .sidebar-footer {
+    padding-top: 9px;
+    padding-bottom: 10px;
+  }
+  .brand-row {
+    padding-top: 22px;
+    padding-bottom: 20px;
+  }
+  .nav-item {
+    height: 39px;
+  }
+  .nav-divider {
+    margin-top: 15px;
+    margin-bottom: 16px;
+  }
+}
+@media (max-height: 660px) {
+  .sidebar .reflection {
+    display: none;
+  }
+  .sidebar-lower {
+    padding-top: 8px;
+  }
+  .nav-item {
+    height: 37px;
+  }
+  .nav-divider {
+    margin-top: 12px;
+    margin-bottom: 13px;
+  }
+  .brand-row {
+    padding-top: 18px;
+    padding-bottom: 17px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    scroll-behavior: auto !important;
+    animation-duration: 0s !important;
+    transition-duration: 0s !important;
+  }
+}
