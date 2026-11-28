@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { NewTripForm } from "@/components/new-trip-form";
 import { AppChip, BrandMark, SectionHeading, Stat } from "@/components/ui";
@@ -142,15 +141,7 @@ export default async function HomePage() {
 
           <div className="relative">
             <div className="relative overflow-hidden rounded-[1.6rem] border border-gold/25 shadow-2xl">
-              <Image
-                src="/images/makkah-haram.jpg"
-                alt="Masjid al-Haram at blue hour in Makkah"
-                width={900}
-                height={1100}
-                priority
-                sizes="(max-width: 1024px) 100vw, 520px"
-                className="h-[330px] w-full object-cover sm:h-[420px] lg:h-[430px]"
-              />
+              <div className="h-[330px] bg-gradient-to-br from-fern via-ink to-gold/40 sm:h-[420px] lg:h-[430px]" aria-hidden="true" />
               <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/25 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-5">
                 <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-gold-soft">
@@ -329,13 +320,7 @@ export default async function HomePage() {
             </div>
           </div>
           <div className="relative min-h-[280px]">
-            <Image
-              src="/images/madinah-nabawi.jpg"
-              alt="Masjid an-Nabawi in Madinah at dusk"
-              fill
-              sizes="(max-width: 1024px) 100vw, 45vw"
-              className="object-cover"
-            />
+            <div className="absolute inset-0 bg-gradient-to-br from-gold/40 via-fern to-ink" aria-hidden="true" />
             <div className="absolute inset-0 bg-gradient-to-r from-ink/80 via-transparent to-transparent lg:bg-gradient-to-l" />
           </div>
         </div>
