@@ -179,31 +179,10 @@ export async function createJourney(input: JourneyInput) {
 
 export async function createDemo() {
   const input = demoInput(riyadhToday());
-  const existing = await db.query.users.findFirst({ where: eq(users.isDemo, true) });
-  if (existing) {
-    await db
-      .update(users)
-      .set({
-        name: input.name,
-        groupType: input.groupType,
-        groupSize: input.groupSize,
-        arrivalCity: input.arrivalCity,
-        departureCity: input.departureCity,
-        language: input.language,
-        largeText: false,
-        walkingTolerance: input.walkingTolerance,
-        luggageCount: input.luggageCount,
-        isDemo: true,
-      })
-      .where(eq(users.id, existing.id));
-    await writeJourney(existing.id, input);
-    await writeSession(existing.sessionToken);
-  } else {
-    const token = randomBytes(32).toString("hex");
-    const [user] = await db.insert(users).values(userPatch(input, token, true)).returning();
-    await writeJourney(user.id, input);
-    await writeSession(token);
-  }
+  const token = randomBytes(32).toString("hex");
+  const [user] = await db.insert(users).values(userPatch(input, token, true)).returning();
+  await writeJourney(user.id, input);
+  await writeSession(token);
   redirect("/dashboard");
 }
 

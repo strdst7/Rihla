@@ -22,7 +22,7 @@ export async function writeSession(token: string) {
   jar.set(SESSION_COOKIE, token, {
     httpOnly: true,
     sameSite: "lax",
-    secure: false,
+    secure: process.env.NODE_ENV === "production",
     path: "/",
     maxAge: 60 * 60 * 24 * 120,
   });
@@ -30,5 +30,5 @@ export async function writeSession(token: string) {
 
 export async function clearSession() {
   const jar = await cookies();
-  jar.set(SESSION_COOKIE, "", { httpOnly: true, sameSite: "lax", secure: false, path: "/", maxAge: 0 });
+  jar.set(SESSION_COOKIE, "", { httpOnly: true, sameSite: "lax", secure: process.env.NODE_ENV === "production", path: "/", maxAge: 0 });
 }

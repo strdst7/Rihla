@@ -28,7 +28,7 @@ export default async function DashboardPage() {
   const city = data.phase === "transit" ? "transit" : data.prayerCity;
   const photo = data.prayerCity === "makkah" ? "/images/haram.jpg" : "/images/nabawi.jpg";
   const photoAlt = data.prayerCity === "makkah" ? "Masjid al-Haram" : "Al-Masjid an-Nabawi";
-  const now = Date.now();
+  const now = new Date().getTime();
   const upcoming = data.activities.find((item) => !item.completed && new Date(item.at).getTime() >= now - 60 * 60000) ?? data.activities.find((item) => item.day === data.today);
   const todayPlan = data.plans.filter((item) => item.planDate === data.today);
   const planDone = todayPlan.filter((item) => item.completed).length;

@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import { createJourney } from "@/lib/actions";
 import { tx, type Lang } from "@/lib/i18n";
 import { hotelsIn } from "@/lib/places";
@@ -76,9 +77,9 @@ export function OnboardingWizard({ today }: { today: string }) {
   return (
     <main className="landing-wrap stack py-6">
       <header className="flex items-center justify-between">
-        <a href="/" className="display text-3xl no-underline">
+        <Link href="/" className="display text-3xl no-underline">
           Rihlah
-        </a>
+        </Link>
         <button className="btn btn-ghost btn-sm" type="button" onClick={() => setLang(lang === "en" ? "ms" : "en")}>
           {lang === "en" ? "Bahasa Melayu" : "English"}
         </button>
