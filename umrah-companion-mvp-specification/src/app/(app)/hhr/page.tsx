@@ -15,7 +15,7 @@ export default async function HhrPage() {
   return (
     <div className="stack">
       <section className="hero-arch min-h-56">
-        <img src="/images/train.jpg" alt="A high-speed train at a modern station, used as atmosphere rather than a photo of the Haramain train" />
+        <img src="/images/train.jpg" alt="Haramain high-speed train" />
         <div className="veil" />
         <div className="hero-copy">
           <p className="kicker">Haramain</p>
