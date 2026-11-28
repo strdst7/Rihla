@@ -1,0 +1,386 @@
+export type City = "makkah" | "madinah" | "jeddah";
+
+export type Place = {
+  id: string;
+  name: string;
+  nameMs: string;
+  city: City;
+  lat: number;
+  lng: number;
+  kind: "mosque" | "hotel" | "ziarah" | "station" | "airport" | "miqat";
+  note: string;
+  noteMs: string;
+};
+
+export const hotels: Place[] = [
+  {
+    id: "pullman-zamzam",
+    name: "Pullman Zamzam Makkah",
+    nameMs: "Pullman Zamzam Makkah",
+    city: "makkah",
+    lat: 21.4194,
+    lng: 39.8265,
+    kind: "hotel",
+    note: "Clock-tower side. A short walk into the Haram if your gate is open.",
+    noteMs: "Sebelah menara jam. Jalan kaki singkat ke Haram jika pintu anda dibuka.",
+  },
+  {
+    id: "fairmont-clock",
+    name: "Fairmont Makkah Clock Royal Tower",
+    nameMs: "Fairmont Makkah Clock Royal Tower",
+    city: "makkah",
+    lat: 21.4186,
+    lng: 39.8255,
+    kind: "hotel",
+    note: "Very close to the mosque. Lifts and crowds are the real delay, not the distance.",
+    noteMs: "Sangat dekat dengan masjid. Lif dan orang ramai lebih melewatkan daripada jarak.",
+  },
+  {
+    id: "hilton-makkah",
+    name: "Hilton Suites Makkah",
+    nameMs: "Hilton Suites Makkah",
+    city: "makkah",
+    lat: 21.4212,
+    lng: 39.8244,
+    kind: "hotel",
+    note: "A few minutes on foot. Agree a lobby meeting point before every outing.",
+    noteMs: "Beberapa minit berjalan. Tetapkan tempat berjumpa di lobi sebelum keluar.",
+  },
+  {
+    id: "conrad-makkah",
+    name: "Conrad Makkah",
+    nameMs: "Conrad Makkah",
+    city: "makkah",
+    lat: 21.4182,
+    lng: 39.8268,
+    kind: "hotel",
+    note: "Near the Haram. Use hotel shuttles only if the walk feels unsafe in the heat.",
+    noteMs: "Dekat Haram. Guna shuttle hotel jika panas membuat jalan kaki tidak selamat.",
+  },
+  {
+    id: "other-makkah",
+    name: "Another Makkah hotel",
+    nameMs: "Hotel Makkah yang lain",
+    city: "makkah",
+    lat: 21.428,
+    lng: 39.818,
+    kind: "hotel",
+    note: "Planning pin about 1 km from the Haram. Drop your real pin in Google Maps.",
+    noteMs: "Pin anggaran sekitar 1 km dari Haram. Letak pin sebenar dalam Google Maps.",
+  },
+  {
+    id: "anwar-movenpick",
+    name: "Anwar Al Madinah Mövenpick",
+    nameMs: "Anwar Al Madinah Mövenpick",
+    city: "madinah",
+    lat: 24.4681,
+    lng: 39.6102,
+    kind: "hotel",
+    note: "Beside the Prophet's Mosque. Walking is usually kinder than waiting for a car.",
+    noteMs: "Di sisi Masjid Nabawi. Jalan kaki biasanya lebih mudah daripada menunggu kereta.",
+  },
+  {
+    id: "dar-taqwa",
+    name: "Dar Al Taqwa Hotel",
+    nameMs: "Hotel Dar Al Taqwa",
+    city: "madinah",
+    lat: 24.4692,
+    lng: 39.6086,
+    kind: "hotel",
+    note: "A short, flat walk. Good for families who want to avoid the northern gates.",
+    noteMs: "Jalan rata yang singkat. Sesuai untuk keluarga yang mahu elak pintu utara.",
+  },
+  {
+    id: "oberoi-madinah",
+    name: "The Oberoi Madinah",
+    nameMs: "The Oberoi Madinah",
+    city: "madinah",
+    lat: 24.4706,
+    lng: 39.6124,
+    kind: "hotel",
+    note: "Slightly north of the mosque. Leave extra time after Isha when the roads fill.",
+    noteMs: "Sedikit ke utara masjid. Tambah masa selepas Isyak apabila jalan sesak.",
+  },
+  {
+    id: "hilton-madinah",
+    name: "Madinah Hilton",
+    nameMs: "Madinah Hilton",
+    city: "madinah",
+    lat: 24.4724,
+    lng: 39.6048,
+    kind: "hotel",
+    note: "About a 12-minute walk. With luggage or elders, a short Bolt ride is kinder.",
+    noteMs: "Kira-kira 12 minit berjalan. Dengan bagasi atau orang tua, Bolt singkat lebih selesa.",
+  },
+  {
+    id: "other-madinah",
+    name: "Another Madinah hotel",
+    nameMs: "Hotel Madinah yang lain",
+    city: "madinah",
+    lat: 24.476,
+    lng: 39.598,
+    kind: "hotel",
+    note: "Planning pin outside the inner ring. Confirm the real walking time in Maps.",
+    noteMs: "Pin anggaran di luar lingkaran dalam. Sahkan masa berjalan dalam Maps.",
+  },
+];
+
+export const landmarks: Place[] = [
+  {
+    id: "haram",
+    name: "Masjid al-Haram",
+    nameMs: "Masjidil Haram",
+    city: "makkah",
+    lat: 21.422487,
+    lng: 39.826206,
+    kind: "mosque",
+    note: "Face the Kaaba from wherever you stand. Follow the gate on your permit or hotel card.",
+    noteMs: "Hadap Kaabah dari tempat anda berdiri. Ikut pintu pada permit atau kad hotel.",
+  },
+  {
+    id: "nabawi",
+    name: "Masjid an-Nabawi",
+    nameMs: "Masjid Nabawi",
+    city: "madinah",
+    lat: 24.46721,
+    lng: 39.611122,
+    kind: "mosque",
+    note: "Ordinary prayers need no permit. Only the Rawdah does.",
+    noteMs: "Solat biasa tidak perlukan permit. Hanya Raudhah yang memerlukannya.",
+  },
+  {
+    id: "quba",
+    name: "Quba Mosque",
+    nameMs: "Masjid Quba",
+    city: "madinah",
+    lat: 24.439167,
+    lng: 39.616944,
+    kind: "ziarah",
+    note: "A well-known hadith speaks of a great reward for praying here. Confirm the wording with your teacher.",
+    noteMs: "Hadis yang masyhur menyebut ganjaran besar bagi solat di sini. Sahkan lafaz dengan guru anda.",
+  },
+  {
+    id: "qiblatain",
+    name: "Masjid al-Qiblatain",
+    nameMs: "Masjid Qiblatain",
+    city: "madinah",
+    lat: 24.4842,
+    lng: 39.5787,
+    kind: "ziarah",
+    note: "The mosque of the two qiblahs. A visit, not a rite. Keep it unhurried.",
+    noteMs: "Masjid dua kiblat. Lawatan, bukan rukun. Jangan tergesa-gesa.",
+  },
+  {
+    id: "uhud",
+    name: "Mount Uhud",
+    nameMs: "Jabal Uhud",
+    city: "madinah",
+    lat: 24.5018,
+    lng: 39.6162,
+    kind: "ziarah",
+    note: "Visit the martyrs' cemetery with adab. No tawaf, no rubbing of graves, no loud gatherings.",
+    noteMs: "Ziarah perkuburan syuhada dengan adab. Tiada tawaf, tiada usap kubur, tiada himpunan bising.",
+  },
+  {
+    id: "baqi",
+    name: "Jannat al-Baqi",
+    nameMs: "Jannatul Baqi",
+    city: "madinah",
+    lat: 24.4676,
+    lng: 39.6164,
+    kind: "ziarah",
+    note: "Beside the Prophet's Mosque. Visiting hours are short and controlled. Follow the barriers.",
+    noteMs: "Di sisi Masjid Nabawi. Waktu ziarah singkat dan dikawal. Ikut penghadang.",
+  },
+  {
+    id: "nur",
+    name: "Jabal al-Nour",
+    nameMs: "Jabal Nur",
+    city: "makkah",
+    lat: 21.4576,
+    lng: 39.8594,
+    kind: "ziarah",
+    note: "Steep steps to the Cave of Hira. Skip it if anyone is elderly, injured, or already exhausted.",
+    noteMs: "Tangga curam ke Gua Hira. Tinggalkan jika ada yang tua, cedera, atau sudah letih.",
+  },
+  {
+    id: "thawr",
+    name: "Jabal Thawr",
+    nameMs: "Jabal Thawr",
+    city: "makkah",
+    lat: 21.3774,
+    lng: 39.8496,
+    kind: "ziarah",
+    note: "A harder climb than Jabal Nur. Not part of Umrah. A ride to the base still leaves a serious walk.",
+    noteMs: "Lebih sukar daripada Jabal Nur. Bukan sebahagian umrah. Kereta ke kaki bukit masih meninggalkan jalan berat.",
+  },
+  {
+    id: "mualla",
+    name: "Jannat al-Mu'alla",
+    nameMs: "Jannatul Mualla",
+    city: "makkah",
+    lat: 21.4328,
+    lng: 39.8282,
+    kind: "ziarah",
+    note: "A gentle ziarah north of the Haram. Suitable when the mountains are not.",
+    noteMs: "Ziarah yang ringan di utara Haram. Sesuai apabila bukit tidak sesuai.",
+  },
+  {
+    id: "mina",
+    name: "Mina",
+    nameMs: "Mina",
+    city: "makkah",
+    lat: 21.4133,
+    lng: 39.8933,
+    kind: "ziarah",
+    note: "You pass this valley in story and, on Hajj, in rite. For Umrah it is a look, not an obligation.",
+    noteMs: "Lembah ini ada dalam sirah dan, pada haji, dalam manasik. Untuk umrah ia lawatan, bukan kewajipan.",
+  },
+  {
+    id: "arafat",
+    name: "Arafat",
+    nameMs: "Arafah",
+    city: "makkah",
+    lat: 21.3549,
+    lng: 39.9841,
+    kind: "ziarah",
+    note: "Far from the hotel. Only go with a booked car and water. Not required for Umrah.",
+    noteMs: "Jauh dari hotel. Pergi hanya dengan kereta yang ditempah dan air. Bukan rukun umrah.",
+  },
+  {
+    id: "abyar-ali",
+    name: "Dhul Hulaifah (Abyar Ali)",
+    nameMs: "Zulhulaifah (Abyar Ali)",
+    city: "madinah",
+    lat: 24.4138,
+    lng: 39.5433,
+    kind: "miqat",
+    note: "The miqat for people leaving Madinah toward Makkah. Make the niat here, not after you have passed it.",
+    noteMs: "Miqat bagi yang keluar dari Madinah ke Makkah. Lafaz niat di sini, bukan selepas melintasinya.",
+  },
+  {
+    id: "hhr-makkah",
+    name: "Makkah HHR Station",
+    nameMs: "Stesen HHR Makkah",
+    city: "makkah",
+    lat: 21.4,
+    lng: 39.8,
+    kind: "station",
+    note: "Planning pin in Ar Rusayfah, a few kilometres from the Haram. Confirm the pin in Maps before you ride.",
+    noteMs: "Pin anggaran di Ar Rusayfah, beberapa kilometer dari Haram. Sahkan pin dalam Maps sebelum menaiki kereta.",
+  },
+  {
+    id: "hhr-madinah",
+    name: "Madinah HHR Station",
+    nameMs: "Stesen HHR Madinah",
+    city: "madinah",
+    lat: 24.478,
+    lng: 39.548,
+    kind: "station",
+    note: "Planning pin in Al Hadra, west of the mosque. Allow a ride, not a walk, especially with bags.",
+    noteMs: "Pin anggaran di Al Hadra, barat masjid. Naik kereta, bukan jalan kaki, terutama dengan bagasi.",
+  },
+  {
+    id: "hhr-jeddah",
+    name: "Jeddah HHR Station",
+    nameMs: "Stesen HHR Jeddah",
+    city: "jeddah",
+    lat: 21.543,
+    lng: 39.173,
+    kind: "station",
+    note: "Central Jeddah station, not the airport. Check which Jeddah stop is printed on your ticket.",
+    noteMs: "Stesen Jeddah pusat, bukan lapangan terbang. Semak hentian Jeddah yang tertera pada tiket.",
+  },
+  {
+    id: "jeddah-airport",
+    name: "Jeddah Airport HHR",
+    nameMs: "HHR Lapangan Terbang Jeddah",
+    city: "jeddah",
+    lat: 21.6796,
+    lng: 39.1565,
+    kind: "airport",
+    note: "The Haramain station sits inside King Abdulaziz International Airport.",
+    noteMs: "Stesen Haramain berada di dalam Lapangan Terbang Antarabangsa King Abdulaziz.",
+  },
+  {
+    id: "madinah-airport",
+    name: "Madinah Airport",
+    nameMs: "Lapangan Terbang Madinah",
+    city: "madinah",
+    lat: 24.5534,
+    lng: 39.705,
+    kind: "airport",
+    note: "Prince Mohammad bin Abdulaziz Airport. Book the ride before you leave the terminal.",
+    noteMs: "Lapangan Terbang Prince Mohammad bin Abdulaziz. Tempah kereta sebelum keluar dari terminal.",
+  },
+];
+
+export const places: Place[] = [...landmarks, ...hotels];
+
+export function findPlace(id: string | null | undefined): Place | undefined {
+  if (!id) return undefined;
+  return places.find((place) => place.id === id);
+}
+
+export function hotelsIn(city: "makkah" | "madinah"): Place[] {
+  return hotels.filter((hotel) => hotel.city === city);
+}
+
+export function placeName(place: Place, lang: "en" | "ms"): string {
+  return lang === "ms" ? place.nameMs : place.name;
+}
+
+export const officialApps = [
+  {
+    key: "nusuk",
+    name: "Nusuk",
+    href: "https://www.nusuk.sa/",
+    blurb: "Rawdah permits and official Umrah services.",
+    blurbMs: "Permit Raudhah dan perkhidmatan umrah rasmi.",
+  },
+  {
+    key: "hhr",
+    name: "HHR Train",
+    href: "https://sar.hhr.sa/",
+    blurb: "Book and open Haramain tickets.",
+    blurbMs: "Tempah dan buka tiket Haramain.",
+  },
+  {
+    key: "ikhlas",
+    name: "ikhlas",
+    href: "https://www.ikhlas.com/",
+    blurb: "Malaysian worship classes, duas, and packages.",
+    blurbMs: "Kelas ibadah, doa, dan pakej dari Malaysia.",
+  },
+  {
+    key: "careem",
+    name: "Careem",
+    href: "https://www.careem.com/",
+    blurb: "Family cars, airport rides, and longer hops.",
+    blurbMs: "Kereta keluarga, lapangan terbang, dan perjalanan lebih jauh.",
+  },
+  {
+    key: "bolt",
+    name: "Bolt",
+    href: "https://bolt.eu/",
+    blurb: "Often the simpler car for a short city hop.",
+    blurbMs: "Selalunya kereta yang lebih ringkas untuk hop bandar yang singkat.",
+  },
+  {
+    key: "maps",
+    name: "Google Maps",
+    href: "https://maps.google.com/",
+    blurb: "Last-mile walking pins and station entrances.",
+    blurbMs: "Pin jalan kaki dan pintu masuk stesen.",
+  },
+] as const;
+
+export function mapsDirections(from: { lat: number; lng: number }, to: { lat: number; lng: number }, mode: "walking" | "driving") {
+  const params = new URLSearchParams({
+    api: "1",
+    origin: `${from.lat},${from.lng}`,
+    destination: `${to.lat},${to.lng}`,
+    travelmode: mode,
+  });
+  return `https://www.google.com/maps/dir/?${params.toString()}`;
+}
