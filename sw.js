@@ -1,4 +1,4 @@
-const CACHE = "umrah-companion-v2";
+const CACHE = "umrah-companion-v3";
 async function cacheShell() {
   const c = await caches.open(CACHE);
   const shell = await fetch("/", { cache: "reload" });
